@@ -1,0 +1,13 @@
+# Visual Studio
+.vs/
+*.vcxproj.user
+
+# Build output (attach prebuilt .lib/.exe files to a GitHub Release instead)
+builds/
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.log
+*.iobj
+*.ipdb
