@@ -1,4 +1,0 @@
-[submodule "AuthProLib"]
-	path = AuthProLib
-	url = https://github.com/AuthProAuthentication/AuthPro-CPP-Library.git
-	branch = main
