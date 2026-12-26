@@ -14,7 +14,7 @@
 std::string name = " ";// Project Name
 std::string ownerid = " ";// Owner ID for the Project
 std::string version = "1.0";// Leave unless changed in the Project Settings
-std::string url = "https://87.83.68.227";// Leave unless there is issues connecting (Alternatives Coming Soon)
+std::string url = "https://authpro.cc";// Leave unless there is issues connecting (Alternatives Coming Soon)
 std::string public_key = "";
 
 AuthPro::api AuthProApp(name, ownerid, version, url, public_key);
