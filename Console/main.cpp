@@ -63,6 +63,7 @@ void PrintUserData() {
                   << (subscription.active ? "" : " (expired or disabled)");
     }
     std::cout << '\n';
+    Sleep(-1);// Freezes the program - testing purposes only.
 }
 
 
