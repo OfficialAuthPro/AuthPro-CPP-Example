@@ -73,7 +73,7 @@ AuthProApp.stop_session_monitor();
 ## Variables
 
 ```cpp
-std::string value = AuthProApp.var("name"); // global variable
+std::string value = AuthProApp.var("name"); // global variable (public ones work before login)
 value = AuthProApp.getvar("name");          // user variable (account logins only)
 AuthProApp.setvar("name", "value");
 ```
@@ -94,6 +94,7 @@ std::string body = AuthProApp.webhook("webhook_id", R"({"key":"value"})"); // th
 
 ```cpp
 AuthProApp.log("message"); // shows in the Client logs tab
+AuthProApp.event("update_check", "1.2.0"); // also sent to webhooks subscribed to client.update_check
 ```
 
 ## Chat
