@@ -124,6 +124,7 @@ AuthProApp.ban("reason"); // disables the account or key and blacklists this HWI
 ```cpp
 AuthProApp.fetchstats();
 std::cout << AuthProApp.app_data.numUsers << AuthProApp.app_data.numOnlineUsers << AuthProApp.app_data.numKeys;
+std::vector<std::string> online = AuthProApp.fetchonline();  // usernames online in the last 5 minutes
 ```
 
 ## Log out
